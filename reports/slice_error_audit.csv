@@ -1,0 +1,7 @@
+Slice,Count,MAE_min,ROC_AUC
+Weather:Cloudy,1493,2.06,0.9868
+Weather:Fog,843,1.99,0.9559
+Weather:Sandstorms,460,2.16,0.975
+Weather:Stormy,1011,2.11,0.9503
+Weather:Sunny,2059,2.06,0.9852
+Weather:Windy,973,2.07,0.9787

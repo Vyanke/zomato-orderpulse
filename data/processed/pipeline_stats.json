@@ -1,0 +1,11 @@
+{
+  "rows": 45593,
+  "train_rows": 31915,
+  "val_rows": 6839,
+  "test_rows": 6839,
+  "breach_rate_pct": 7.18,
+  "memory_before_mb": 15.48,
+  "memory_after_mb": 6.85,
+  "memory_reduction_pct": 55.74,
+  "elapsed_sec": 1.05
+}
